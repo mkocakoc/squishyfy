@@ -1,0 +1,19 @@
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Database & Logs
+state.db
+*.log
+
+# Icons
+app_icon.ico
